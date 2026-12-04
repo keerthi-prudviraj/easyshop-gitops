@@ -13,7 +13,7 @@ spec:
 
       containers:
         - name: migration
-          image: prudvirajkeerthi/easyshop-migration:3
+          image: prudvirajkeerthi/easyshop-migration:4
           imagePullPolicy: IfNotPresent
 
           env:

@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: easyshop
-          image: prudvirajkeerthi/easyshop-app:3
+          image: prudvirajkeerthi/easyshop-app:4
           imagePullPolicy: IfNotPresent
 
           ports:
